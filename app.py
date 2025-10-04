@@ -90,7 +90,8 @@ st.header('Movie Recommender System Using Machine Learning')
 try:
     movies_dict = pickle.load(open('artifacts/movie_dict.pkl', 'rb'))
     movies = pd.DataFrame(movies_dict)
-    similarity = pickle.load(open('artifacts/similarity.pkl', 'rb'))
+    import bz2
+    similarity = pickle.load(bz2.open('artifacts/similarity.pkl.bz2', 'rb'))
 except FileNotFoundError:
     st.error("Model files not found. Please run the data processing notebook first.")
     st.stop()
