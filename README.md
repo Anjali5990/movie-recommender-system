@@ -21,25 +21,14 @@ A content-based movie recommendation system built using machine learning that su
 ## Usage Examples
 
 ### Recommendation for "Avatar"
+![Avatar Recommendations](demo/demo1.png)
 
 ### Recommendation for "Pirates of the Caribbean"
+![Pirates Recommendations](demo/demo2.png)
 
 ### Recommendation for "The Dark Knight Rises"
+![Batman Recommendations](demo/demo3.png)
 
 ## Installation
 
 1. Clone the repository:
-```
-git clone https://github.com/Anjali5990/movie-recommender-system.git
-cd movie-recommender-system
-```
-
-2. Install dependencies:
-```
-pip install -r requirements.txt
-```
-
-3. Run the application:
-```
-streamlit run app.py
-```
